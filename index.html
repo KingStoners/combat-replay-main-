@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101116">
+
+<title>Combat Replay</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">COMBAT<span>REPLAY</span></div>
+  <p>THE HOME OF COMBAT SPORTS</p>
+</header>
+
+<main>
+
+<section class="hero">
+  <h1>WATCH THE<br><span>FIGHT AGAIN.</span></h1>
+  <p>Your combat sports replay library.</p>
+</section>
+
+<input
+  type="search"
+  id="search"
+  placeholder="Search fighters, events..."
+>
+
+<nav class="filters">
+  <button class="active" data-category="all">ALL</button>
+  <button data-category="mma">MMA</button>
+  <button data-category="boxing">BOXING</button>
+  <button data-category="bare-knuckle">BARE KNUCKLE</button>
+</nav>
+
+<section>
+  <div class="section-heading">
+    <h2>RECENT REPLAYS</h2>
+    <span>LATEST</span>
+  </div>
+
+  <div id="fight-list" class="fight-grid">
+    <p>Loading fights...</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  COMBAT REPLAY © 2026
+</footer>
+
+<div id="player" class="player hidden">
+  <button id="close-player">✕ CLOSE</button>
+  <h2 id="player-title"></h2>
+
+  <div class="video-container">
+    <iframe id="video" allowfullscreen></iframe>
+  </div>
+
+  <p id="player-message"></p>
+
+  <a id="original-link" target="_blank"
+     rel="noopener noreferrer">
+    WATCH ORIGINAL VIDEO ↗
+  </a>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
