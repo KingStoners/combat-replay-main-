@@ -1,0 +1,36 @@
+
+[
+  {
+    "title": "Sample MMA Fight",
+    "category": "mma",
+    "promotion": "UFC",
+    "event": "Sample Event",
+    "date": "2026-12-01",
+    "thumbnail": "",
+    "embedUrl": "",
+    "url": "",
+    "approved": true
+  },
+  {
+    "title": "Sample Boxing Fight",
+    "category": "boxing",
+    "promotion": "Boxing",
+    "event": "Sample Boxing Event",
+    "date": "2026-11-28",
+    "thumbnail": "",
+    "embedUrl": "",
+    "url": "",
+    "approved": true
+  },
+  {
+    "title": "Sample Bare Knuckle Fight",
+    "category": "bare-knuckle",
+    "promotion": "BKFC",
+    "event": "Sample Event",
+    "date": "2026-11-25",
+    "thumbnail": "",
+    "embedUrl": "",
+    "url": "",
+    "approved": true
+  }
+]
